@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OmSai Foundation is a community-led initiative inspired by the values of Shraddha, Saburi and Seva, with a focus on supporting older people and sharing food.">
+  <title>OmSai Foundation | A Small Beginning. A Bigger Dream.</title>
+  <style>
+    :root {
+      --saffron: #d97824;
+      --saffron-dark: #a94f13;
+      --cream: #fff9ef;
+      --ink: #2d2925;
+      --muted: #6d655d;
+      --green: #456b50;
+      --white: #fff;
+      --line: #eadfce;
+      --shadow: 0 12px 35px rgba(71, 48, 24, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--ink); background: var(--cream); line-height: 1.65; }
+    a { color: inherit; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .topbar { background: #34271f; color: #fff4e6; text-align: center; padding: 8px 16px; font: 12px Arial, sans-serif; letter-spacing: .12em; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(255,249,239,.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .nav { max-width: 1120px; margin: auto; padding: 13px 22px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .mark { width: 43px; height: 43px; border-radius: 50%; display: grid; place-items: center; background: var(--saffron); color: white; font-size: 24px; }
+    .brand strong { display: block; font-size: 20px; line-height: 1.1; }
+    .brand small { display: block; font: 10px Arial, sans-serif; letter-spacing: .16em; color: var(--muted); margin-top: 4px; }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+    nav a { text-decoration: none; font: 13px Arial, sans-serif; color: #51473f; }
+    nav a:hover { color: var(--saffron-dark); }
+    .nav-cta { background: var(--saffron); color: white !important; padding: 10px 15px; border-radius: 5px; }
+    .hero { background: linear-gradient(115deg, rgba(39,27,18,.83), rgba(77,48,24,.55)), radial-gradient(circle at 78% 30%, #dca45e, #5b3925 72%); color: white; min-height: 530px; display: flex; align-items: center; }
+    .hero-inner { width: 100%; max-width: 1120px; margin: auto; padding: 80px 22px; }
+    .eyebrow { font: 12px Arial, sans-serif; text-transform: uppercase; letter-spacing: .22em; color: #ffd7a3; }
+    h1 { font-size: clamp(43px, 7vw, 76px); line-height: 1.03; max-width: 760px; margin: 18px 0; font-weight: 500; }
+    .hero p { max-width: 600px; color: #f7e9d8; font-size: 19px; }
+    .button { display: inline-block; margin: 18px 10px 0 0; padding: 13px 20px; border-radius: 4px; background: var(--saffron); color: white; text-decoration: none; font: bold 13px Arial, sans-serif; }
+    .button.outline { background: transparent; border: 1px solid rgba(255,255,255,.65); }
+    .motto { background: #f2e4d0; text-align: center; padding: 23px 15px; color: #79512e; font-size: 18px; letter-spacing: .09em; }
+    section { padding: 78px 22px; }
+    .wrap { max-width: 1050px; margin: auto; }
+    .section-kicker { font: 11px Arial, sans-serif; text-transform: uppercase; letter-spacing: .2em; color: var(--saffron-dark); }
+    h2 { font-size: clamp(32px, 4vw, 46px); line-height: 1.15; font-weight: 500; margin: 10px 0 18px; }
+    .intro { max-width: 720px; color: var(--muted); font-size: 18px; }
+    .about-grid, .cards, .transparency-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 34px; }
+    .panel, .card { background: white; border: 1px solid var(--line); border-radius: 8px; padding: 27px; box-shadow: var(--shadow); }
+    .panel h3, .card h3 { margin: 0 0 10px; font-size: 23px; font-weight: 500; }
+    .panel p, .card p { margin: 0; color: var(--muted); }
+    .icon { font-size: 29px; margin-bottom: 12px; }
+    .work { background: #f6eee2; }
+    .cards { grid-template-columns: repeat(2, 1fr); }
+    .card { border-top: 4px solid var(--saffron); }
+    .values { background: #3b3028; color: white; text-align: center; }
+    .values p { color: #e8d8c8; max-width: 700px; margin: auto; font-size: 18px; }
+    .values .virtues { margin-top: 24px; color: #ffd39d; font-size: 22px; letter-spacing: .08em; }
+    .transparency-grid { grid-template-columns: 1.2fr .8fr; align-items: start; }
+    .notice { background: #fff3df; border-left: 4px solid var(--saffron); padding: 18px 20px; color: #5c4936; font: 14px/1.6 Arial, sans-serif; }
+    .token-address { overflow-wrap: anywhere; padding: 12px; background: #f6f1e9; border: 1px solid var(--line); border-radius: 5px; font: 12px/1.6 monospace; }
+    .list { padding-left: 20px; color: var(--muted); }
+    .devotion { text-align: center; background: #fff9ef; }
+    .devotion-photo { display: block; width: min(100%, 500px); aspect-ratio: 1; object-fit: cover; margin: 26px auto 0; border-radius: 12px; box-shadow: var(--shadow); }
+    .media-section { background: #f6eee2; }
+    .video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 30px; }
+    .video-card { background: white; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); }
+    .video-card video { display: block; width: 100%; background: #201a16; aspect-ratio: 16 / 9; }
+    .video-card h3 { margin: 0; padding: 16px 20px; font-size: 20px; font-weight: 500; }
+    .contact { background: #f2e4d0; }
+    .contact-box { background: white; border-radius: 8px; padding: 30px; border: 1px solid var(--line); }
+    .contact-line { margin: 8px 0; color: var(--muted); }
+    footer { background: #2d241e; color: #e8d8c8; padding: 28px 22px; font: 12px/1.7 Arial, sans-serif; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; }
+    .smallprint { color: #bcae9f; max-width: 720px; }
+    @media (max-width: 720px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      nav { gap: 12px; }
+      .about-grid, .cards, .transparency-grid, .video-grid { grid-template-columns: 1fr; }
+      .hero { min-height: 470px; }
+      section { padding: 58px 19px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">SHRADDHA · SABURI · SEVA</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="OmSai Foundation home">
+        <span class="mark">ॐ</span>
+        <span><strong>OmSai Foundation</strong><small>COMPASSION IN ACTION</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Our Mission</a>
+        <a href="#sai-baba">Sai Baba</a>
+        <a href="#videos">Videos</a>
+        <a href="#transparency">Transparency</a>
+        <a href="#contact" class="nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Inspired by the teachings of Shirdi Sai Baba</div>
+        <h1>A Small Beginning.<br>A Bigger Dream.</h1>
+        <p>We believe kindness should reach everyone. OmSai Foundation is a community-led initiative with a simple purpose: to care for older people who need support and to share food with people facing hunger.</p>
+        <a class="button" href="#work">Discover Our Mission</a>
+        <a class="button outline" href="#contact">Get in Touch</a>
+      </div>
+    </section>
+
+    <div class="motto">One Mission. One Humanity. Countless Acts of Kindness.</div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-kicker">Who we are</div>
+        <h2>Service begins with compassion.</h2>
+        <p class="intro">OmSai Foundation is being built around the belief that every person deserves dignity, care and a helping hand. Inspired by Shirdi Sai Baba, our aim is to turn compassion into practical support for people in our community.</p>
+        <div class="about-grid">
+          <article class="panel">
+            <h3>Our vision</h3>
+            <p>A community where older people are treated with respect and no one is forgotten when they need food or support.</p>
+          </article>
+          <article class="panel">
+            <h3>Our commitment</h3>
+            <p>To work thoughtfully, communicate honestly and share clear updates about activities and the use of funds as the initiative develops.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="section-kicker">What we hope to do</div>
+        <h2>Small acts can make a meaningful difference.</h2>
+        <p class="intro">Our initial focus is on two essential needs. Activities will be listed here as they are organised and independently confirmed.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">🤝</div>
+            <h3>Care for older people</h3>
+            <p>Support neglected or isolated elderly people through practical assistance, companionship and help connecting with appropriate local services.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🍲</div>
+            <h3>Food assistance</h3>
+            <p>Help provide meals and essential food support to people and families experiencing hardship, working with responsible local volunteers and providers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="devotion" id="sai-baba">
+      <div class="wrap">
+        <div class="section-kicker">✨ With love and devotion ✨</div>
+        <h2>✨ Shirdi Sai Baba ✨</h2>
+        <img class="devotion-photo" src="media/sai-baba.jpeg" alt="Portrait of Shirdi Sai Baba" loading="lazy">
+      </div>
+    </section>
+
+    <section class="media-section" id="videos">
+      <div class="wrap">
+        <div class="section-kicker">Moments of devotion</div>
+        <h2>Watch and reflect.</h2>
+        <div class="video-grid">
+          <article class="video-card">
+            <video controls preload="metadata" playsinline aria-label="Om devotional video"><source src="media/Om.mp4" type="video/mp4">Your browser does not support video playback.</video>
+            <h3>Om</h3>
+          </article>
+          <article class="video-card">
+            <video controls preload="metadata" playsinline aria-label="OmSai devotional video"><source src="media/OmSai.mp4" type="video/mp4">Your browser does not support video playback.</video>
+            <h3>OmSai</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="values">
+      <div class="wrap">
+        <div class="section-kicker" style="color:#ffd39d">The values that guide us</div>
+        <h2>Faith expressed through service.</h2>
+        <p>We draw inspiration from the values of faith, patience and selfless service. Our purpose is not recognition, but to help where help is needed.</p>
+        <div class="virtues">Shraddha · Saburi · Seva</div>
+      </div>
+    </section>
+
+    <section id="transparency">
+      <div class="wrap">
+        <div class="section-kicker">Openness and accountability</div>
+        <h2>Trust is built through transparency.</h2>
+        <p class="intro">We intend to publish clear records of confirmed activities and any funds received or spent. This section should be updated with verifiable information before public launch.</p>
+        <div class="transparency-grid">
+          <div class="panel">
+            <h3>What we will report</h3>
+            <ul class="list">
+              <li>Dates, locations and descriptions of completed activities.</li>
+              <li>Meals or food packages distributed, supported by records.</li>
+              <li>Support provided to older people, while protecting their privacy.</li>
+              <li>Funds actually received, spent and remaining, with appropriate records.</li>
+              <li>Any digital-token holdings and transactions, if applicable and lawfully disclosed.</li>
+            </ul>
+          </div>
+          <div class="notice">
+            <strong>Important information about digital tokens</strong>
+            <p>This initiative's token is a separate digital asset and is not a donation, a guarantee of charitable support, or a promise of financial return. Token prices can rise or fall, and tokens may be difficult to sell. No one should buy a token expecting a profit or a guaranteed charitable outcome.</p>
+            <p>Any token-related activity and use of trust funds must be reviewed and handled by the responsible adult trustees with qualified legal, tax and financial advice. Do not publish unverified claims about token value or charity impact.</p>
+            <strong>Token mint address (for identification only)</strong>
+            <div class="token-address">HCuCjkEPwMRbLV8P3caq1J99KpZC7bkT4SumL3Abpump</div>
+            <p><em>Mint address supplied by the project organiser; not independently verified here.</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-kicker">Connect with us</div>
+        <h2>Every good effort starts with a conversation.</h2>
+        <div class="contact-box">
+          <p class="intro" style="margin-top:0">For general enquiries, volunteering discussions or community collaboration, please contact the foundation team.</p>
+          <p class="contact-line"><strong>Email:</strong> <a href="mailto:munna_k3@outlook.com">munna_k3@outlook.com</a></p>
+          <p class="contact-line"><strong>Phone:</strong> Not available — please contact us by email.</p>
+          <p class="contact-line"><strong>Location:</strong> India</p>
+          <p class="contact-line"><strong>Legal status:</strong> Trust registration in progress.</p>
+          <p style="font:12px/1.6 Arial,sans-serif;color:#8a7b6b">OmSai Foundation is currently in the process of registering as a trust. It should not be described as a registered trust or registered charity until registration is complete.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><strong>OmSai Foundation</strong><br>Compassion in action.</div>
+      <div class="smallprint">This website is for general information. It is not an offer, solicitation or recommendation to buy or sell any digital asset. Charity registration, tax treatment and regulatory status must be accurately stated and confirmed by the responsible trustees before publication.</div>
+      <div>© <span id="year"></span> OmSai Foundation</div>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
